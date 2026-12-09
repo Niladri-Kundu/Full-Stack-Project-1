@@ -1,0 +1,66 @@
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Playfair Display", Georgia, Cambria, "Times New Roman", serif;
+  --font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --color-paper: #FBF8F3;
+  --color-linen: #F3ECE1;
+  --color-ink: #1C1917;
+  --color-walnut: #57534E;
+  --color-hairline: #E6DDD0;
+  --color-forest: #1B4332;
+  --color-forest-hover: #143326;
+  --color-burgundy: #7C2D36;
+  --color-gold: #B47B2B;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    scroll-behavior: smooth;
+    background-color: #FBF8F3;
+    color: #1C1917;
+  }
+
+  h1, h2, h3, .font-display {
+    font-family: var(--font-serif);
+    text-wrap: balance;
+  }
+
+  button, a, input, select, textarea {
+    outline-color: #1B4332;
+  }
+}
+
+.book-spine-shadow {
+  box-shadow:
+    inset 10px 0 18px -10px rgba(0, 0, 0, 0.35),
+    inset -2px 0 4px rgba(255, 255, 255, 0.14),
+    0 10px 24px -10px rgba(28, 25, 23, 0.22);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+@media print {
+  body * {
+    visibility: hidden;
+  }
+  #printable-invoice, #printable-invoice * {
+    visibility: visible;
+  }
+  #printable-invoice {
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 100%;
+    background: white;
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "name": "Reader's Paradise",
+  "description": "A modern independent online bookstore for discovering, exploring, and purchasing literary fiction, non-fiction, comics, manga, and graphic novels.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
